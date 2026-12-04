@@ -56,9 +56,6 @@ src/com/codenova/payroll/
 See `demo/` for a sample terminal run and the accompanying project walkthrough video supplied with this project package.
 
 
-https://github.com/user-attachments/assets/cf472a1f-58af-4af7-a8dc-d4889e9c9602
-
-
 
 https://github.com/user-attachments/assets/edb25718-37f0-44a7-aa67-599312723147
 
