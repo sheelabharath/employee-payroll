@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/abddfd66-e617-4113-afc1-067931bd6576
+
 [README.md](https://github.com/user-attachments/files/35871801/README.md)
 # Employee Payroll & Attendance System
 
@@ -50,3 +54,13 @@ src/com/codenova/payroll/
 
 ## Demo
 See `demo/` for a sample terminal run and the accompanying project walkthrough video supplied with this project package.
+
+
+https://github.com/user-attachments/assets/cf472a1f-58af-4af7-a8dc-d4889e9c9602
+
+
+
+https://github.com/user-attachments/assets/edb25718-37f0-44a7-aa67-599312723147
+
+
+
