@@ -1,0 +1,8 @@
+=== CODENOVA EMPLOYEE PAYROLL ===
+ID      NAME               TYPE          GROSS        TAX        NET       
+E101    Asha Rao           FullTimeEmployee   65000.00    6500.00   58250.00
+E102    Ravi Kumar         HourlyEmployee   54000.00    2700.00   51300.00
+E103    Meera Shah         FullTimeEmployee   48000.00    3840.00   43660.00
+
+Engineering department filter: 1 employee(s)
+Employee data saved to data/employees.csv

@@ -1,0 +1,4 @@
+type,id,name,department,designation,monthlySalary,hourlyRate,hoursWorked,taxRate,absentDays
+FULL_TIME,E101,Asha Rao,Engineering,Developer,65000,,,0.10,1
+HOURLY,E102,Ravi Kumar,Support,Analyst,,450,120,0.05,0
+FULL_TIME,E103,Meera Shah,HR,HR Executive,48000,,,0.08,2
